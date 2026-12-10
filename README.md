@@ -14,6 +14,12 @@ Networked Computer Systems Administration technician (ASIR) with training in **A
 ---
 
 ## 🚀 Featured Projects
+- **[Air Quality in Navarre, 2011–2026 — Power BI](https://github.com/pablooiiribarren/navarra-air-quality-powerbi)**
+  Power BI report on the hourly open data of Navarre's air quality network (8.6M rows,
+  14 stations), checked against Spanish law, the EU 2030 limits and the WHO guidelines.
+  Star schema built with Power Query, 56 DAX measures, 4 report pages and a Python script
+  that recomputes the report's figures to verify the measures. README in English and Spanish.
+
 - **[Madrid Rental Price Prediction — MLOps on AWS](https://github.com/pablooiiribarren/madrid-rental-price-mlops)**
   End-to-end MLOps pipeline on AWS SageMaker: PySpark ETL in AWS Glue, S3 data lake,
   Bayesian hyperparameter tuning (R² from 0.719 to 0.787), bias auditing with
@@ -54,7 +60,7 @@ Networked Computer Systems Administration technician (ASIR) with training in **A
 **Machine Learning:** scikit-learn, Keras / TensorFlow, PyTorch, Hugging Face Transformers  
 **Big Data & Cloud:** PySpark, AWS (S3, Glue, SageMaker)  
 **Databases:** MySQL / MariaDB  
-**Visualization:** Plotly, Streamlit, Matplotlib, Seaborn  
+**BI & Visualization:** Power BI (Power Query, DAX), Plotly, Streamlit, Matplotlib, Seaborn  
 **Systems & Tools:** Linux, Windows Server, Docker, Git
 
 ---
